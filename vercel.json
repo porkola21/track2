@@ -1,0 +1,24 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/cambio",
+      "schedule": "0 5 * * *"
+    },
+    {
+      "path": "/api/cron/meta",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/estrutura",
+      "schedule": "30 6 * * *"
+    },
+    {
+      "path": "/api/cron/financeiro",
+      "schedule": "0 7 * * *"
+    },
+    {
+      "path": "/api/cron/fechar-dia",
+      "schedule": "10 3 * * *"
+    }
+  ]
+}
